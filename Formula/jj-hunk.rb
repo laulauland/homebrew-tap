@@ -1,14 +1,14 @@
 class JjHunk < Formula
   desc "Programmatic hunk selection for jj"
   homepage "https://github.com/laulauland/jj-hunk"
-  url "https://github.com/laulauland/jj-hunk/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "e6ad21c4725d024a849e54557af3a8f5770ef872efb537dc72e69bbb7515c4d8"
+  url "https://github.com/laulauland/jj-hunk/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "2147daeafe3d6637c83f141bbc9388614e55f7eb9e0a0479dd0167c565e6777e"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/laulauland/jj-hunk/releases/download/v0.4.0"
-    sha256 arm64_sequoia: "037f3c89d56de8e85254f889c1c30cbcfe5fba4341a2e8b661edf0da7608ebca"
-    sha256 x86_64_linux: "22bc5c2986e9a67e3b0280da86486d574fcebd3d6363c8d2a78b46d05150fece"
+    root_url "https://github.com/laulauland/jj-hunk/releases/download/v0.4.1"
+    sha256 arm64_sequoia: "512f4117d0a318b05c1c9d37e9f8c252f963981d76d666782bb82b24d378da15"
+    sha256 x86_64_linux: "091071c9f0a346d307d4e7a6db9ce1f8c2eb3db5aabdd166e4ec594074f9cea2"
   end
 
   depends_on "rust" => :build
