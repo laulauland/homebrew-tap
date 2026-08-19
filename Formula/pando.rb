@@ -1,14 +1,14 @@
 class Pando < Formula
   desc "Isolated copy-on-write workspaces with native jj integration"
   homepage "https://github.com/laulauland/pando"
-  url "https://github.com/laulauland/pando/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "16901f95ecb5bcdffeb6a73140da6e7915b97d31b71778f2f933cef7ef5af01a"
+  url "https://github.com/laulauland/pando/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "5fe2a25781c38b74ee18d29f809391bb70edaa0787401eeea706504c820e299c"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/laulauland/pando/releases/download/v0.4.0"
-    sha256 arm64_sequoia: "049eacf1ddaa207fb35386f4716f3668b49d38a4b5e89780b1b0aaa41dc0079e"
-    sha256 x86_64_linux: "b67a022bb7e6c242b896bbfe6687a7d55b8cd07770bc2077c7c12703fe235942"
+    root_url "https://github.com/laulauland/pando/releases/download/v0.5.0"
+    sha256 arm64_sequoia: "dd187f46f5b60e25c75dc37265ef4b554ef1e42633c97d70ab411293b396acaa"
+    sha256 x86_64_linux: "ce90aebe4df854f81bdda2e36ef4006e5987a319d37f1d5d94be4aebf86a0607"
   end
 
   on_linux do
