@@ -1,14 +1,14 @@
 class Tandem < Formula
   desc "jj workspaces over the network — one server, many agents, real files"
   homepage "https://github.com/laulauland/tandem"
-  url "https://github.com/laulauland/tandem/archive/refs/tags/v0.3.5.tar.gz"
-  sha256 "632a6b5e0ad4dca35e83ec64d7d274c768812aabaeb37e42649e75fc8fd60b2f"
+  url "https://github.com/laulauland/tandem/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "e834481d9f28d6e80ee8afcb421f037378011679525c93f6e12c842e8cdea870"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/laulauland/tandem/releases/download/v0.3.5"
-    sha256 arm64_sequoia: "56142370347098e8afcfc3060fef0c21c5a394011ef8e6e7f473c549b429c749"
-    sha256 x86_64_linux: "585974139259c4ab41dd67f01f76341005eaf198fc09e1664ea0cda890bc59af"
+    root_url "https://github.com/laulauland/tandem/releases/download/v0.4.0"
+    sha256 arm64_sequoia: "5ac83eee474edd4ed97c1a4a019240a8e2d4d3e130e624cd666987a1ed95c3d7"
+    sha256 x86_64_linux: "b82b99f1085c2c87a7a24254f77b21d3de62c677eaf7c722b374d87d471b0d35"
   end
 
   depends_on "rust" => :build
