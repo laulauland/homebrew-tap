@@ -1,23 +1,25 @@
 class Tandem < Formula
-  desc "jj workspaces over the network — one server, many agents, real files"
+  desc "Headless, self-hosted version control for agent swarms"
   homepage "https://github.com/laulauland/tandem"
-  url "https://github.com/laulauland/tandem/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "e834481d9f28d6e80ee8afcb421f037378011679525c93f6e12c842e8cdea870"
+  url "https://github.com/laulauland/tandem/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "2ab3b626ee9c0b2821dace3b29fc0577d4fa57141c1ec2beab59e46bfccd99eb"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/laulauland/tandem/releases/download/v0.4.0"
-    sha256 arm64_sequoia: "5ac83eee474edd4ed97c1a4a019240a8e2d4d3e130e624cd666987a1ed95c3d7"
-    sha256 x86_64_linux: "b82b99f1085c2c87a7a24254f77b21d3de62c677eaf7c722b374d87d471b0d35"
+    root_url "https://github.com/laulauland/tandem/releases/download/v0.5.0"
+    sha256 arm64_sequoia: "0c64ca28582affb3c5b7b8ff4d5f267beeae8104d077ffe576d01b2ba771e343"
+    sha256 x86_64_linux: "e0177d650ae2c417b5ed44218c2d359c7b28d46d57eb4e08c14135873341f845"
+    sha256 arm64_linux: "f851c9e77104442faefba51950d10e26b69ac980d693b3493629158ab108d1a8"
   end
 
   depends_on "rust" => :build
 
   def install
-    system "cargo", "install", *std_cargo_args
+    system "cargo", "install", "--bins", *std_cargo_args(path: "crates/cli")
   end
 
   test do
     assert_match "tandem", shell_output("#{bin}/tandem --help")
+    assert_match "tandem", shell_output("#{bin}/td --help")
   end
 end
