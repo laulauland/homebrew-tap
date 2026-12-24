@@ -1,15 +1,15 @@
 class Tandem < Formula
   desc "Headless, self-hosted version control for agent swarms"
   homepage "https://github.com/laulauland/tandem"
-  url "https://github.com/laulauland/tandem/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "2ab3b626ee9c0b2821dace3b29fc0577d4fa57141c1ec2beab59e46bfccd99eb"
+  url "https://github.com/laulauland/tandem/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "91183a546c3022f5f133b5b947b613d377272611947bffaa5a2049a87725f568"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/laulauland/tandem/releases/download/v0.5.0"
-    sha256 arm64_sequoia: "0c64ca28582affb3c5b7b8ff4d5f267beeae8104d077ffe576d01b2ba771e343"
-    sha256 x86_64_linux: "e0177d650ae2c417b5ed44218c2d359c7b28d46d57eb4e08c14135873341f845"
-    sha256 arm64_linux: "f851c9e77104442faefba51950d10e26b69ac980d693b3493629158ab108d1a8"
+    root_url "https://github.com/laulauland/tandem/releases/download/v0.6.0"
+    sha256 arm64_sequoia: "ab86fe5acdfb7c9fde973353458cc6d11997ed65ffc020c275ae2968773874ba"
+    sha256 x86_64_linux: "022c773ed67938e5e4e70b3f89cb1496ce1802afe85473af4b9b39a4eeb74074"
+    sha256 arm64_linux: "0548458c60b15cdf3314369d382d077bf7b1112a86dbc496b54dd5d08ca4f8f7"
   end
 
   depends_on "rust" => :build
